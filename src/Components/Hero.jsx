@@ -3,7 +3,7 @@
 function Hero() {
 
     return (
-        <main className="h-auto w-auto text-xs flex justify-center items-center m-10 font-snas">
+        <main className="h-auto w-auto text-xs flex justify-center items-center m-10 font-snas overflow-hidden">
 
             <form className="flex justify-center items-center gap-8">
 
@@ -51,7 +51,7 @@ function Hero() {
 
                     </div>
 
-                    <div className="border-1 border-gray-400 rounded-sm py-6 px-20 w-full mt-4">
+                    <div className="border-1 border-gray-400 rounded-sm py-6 px-18 w-full mt-4">
 
                         <p>Não tem uma conta? <a className="text-blue-600 font-bold" href="#">Cadastre-se</a></p>
 
